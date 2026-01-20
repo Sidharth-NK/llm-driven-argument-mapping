@@ -18,6 +18,7 @@ dependencies = [
     "pandas",
     "tqdm"
 ]
-
+[project.scripts]
+argmap = "argument_mapping.cli:main"
 [project.urls]
 Repository = "https://github.com/Sidharth-NK/llm-driven-argument-mapping"

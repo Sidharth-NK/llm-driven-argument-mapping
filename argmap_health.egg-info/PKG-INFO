@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: argmap-health
+Version: 0.1.0
+Summary: Stakeholder-aware argument graph extraction from policy text
+Author: Your Name
+License: MIT
+Project-URL: Repository, https://github.com/Sidharth-NK/llm-driven-argument-mapping
+Requires-Dist: transformers
+Requires-Dist: torch
+Requires-Dist: pydantic
+Requires-Dist: networkx
+Requires-Dist: matplotlib
+Requires-Dist: pdfplumber
+Requires-Dist: pandas
+Requires-Dist: tqdm

@@ -1,3 +1,6 @@
+from __future__ import annotations
+from argument_mapping.schemas import ArgumentGraph
+
 # -------- Visual Mappings --------
 STAKEHOLDER_COLORS = {
     "Industry": "#1f77b4",

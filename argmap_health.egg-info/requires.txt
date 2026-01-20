@@ -1,0 +1,8 @@
+transformers
+torch
+pydantic
+networkx
+matplotlib
+pdfplumber
+pandas
+tqdm

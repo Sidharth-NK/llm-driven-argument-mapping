@@ -1,3 +1,7 @@
+from __future__ import annotations
+from argument_mapping.schemas import ArgumentGraph
+from argument_mapping.schemas import ArgumentGraph, ArgumentNode, ArgumentEdge
+
 def extract_json_block(text: str) -> str:
     """
     Extract the first JSON object found in a string.

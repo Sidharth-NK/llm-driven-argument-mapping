@@ -1,3 +1,7 @@
+from __future__ import annotations
+from argument_mapping.schemas import ArgumentGraph
+
+
 def stakeholder_bias_analysis(graph: ArgumentGraph):
     """
     Computes descriptive bias statistics from an ArgumentGraph.
